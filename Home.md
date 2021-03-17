@@ -10,7 +10,7 @@ This prototype is based on a game that my friends and I made for a gamejam, at C
 
 ## Design Questions
 
-Considering that my two first prototypes were limited in scope (create a specific game mechanic), I decided to work with a bigger environment this time and spend less time on the game mechanics.  My design goal was to create a small map that the player could explore, and catch items whilst avoiding dangerous enemies.  I think my prototype successfully answers this as my goal was accomplished.
+Considering that the scope of my first two prototypes was limited to testing a specific game mechanic, I decided to work with a bigger environment this time and spend less time on the mechanics.  My design goal was to create a small map that the player could explore, and catch items whilst avoiding dangerous enemies.  I think my prototype successfully answers this as it contains a nice stylized map that the player can roam around, fetch eggs and avoid light.
 
 ## Questions for playtesters
 
