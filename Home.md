@@ -23,4 +23,29 @@ Considering that the scope of my first two prototypes was limited to testing a s
 
 ## Notes from playtesting
 
+Observations by my playtesters, by question:
+> Was the tractor easy or difficult to control?
+
+Testers found the tractor fairly easy to control.  However, the tractor's rotation was not very close to reality, as it perfectly rotated around its axis.  Furthermore, some testers encountered a problem where their tractor would randomly stop even though they were not hitting an obstacle.
+
+> Was the goal of the game clear, or did you wander around pointlessly wondering what to do?
+
+One tester stated that she wandered around a bit before finding the eggs to collect.  The others said that the goal was clearly explained, although some would have appreciated if the instructions were in English rather than in French.
+
+> Were you able to catch all twelve eggs?  Were they easy or difficult to find?
+
+Playtesters said the eggs were easy to find and most of them found them all.
+
+> Was it difficult to avoid the enemies? (Police car, train, cows, other random lights)
+
+The enemies were easy to avoid.  I believe something did not work right with the cows, as all playtesters said they only encountered the police car and the train.  Both of them were easy to avoid as their movement was very predictable.
+
 ## Results analysis
+
+In general, testers enjoyed the prototype.  From their feedback, the main improvements I think should be made, are:
+* Adding more enemies and making their movement less predictable
+* Making it more obvious when the player gets caught by an enemy
+* Adding an end screen when the goal is achieved
+* Making the tractor's movement more natural (rotation more akin to how a tractor moves in real life)
+
+As for the french text issue, I explained my problem in the readme. I could not re-write the text to english because the text was embedded into images, for which I do not have the Photoshop files.  I decided to leave it as is for this prototype.  However, if I was to push this prototype further, I would definitely find a way to translate the instructions into this university's language.
